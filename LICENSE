@@ -1,21 +1,118 @@
-MIT License
+Noncommercial Network Copyleft License 1.0
+SPDX-License-Identifier: LicenseRef-AGPL-3.0-or-later-NC-NoRust-MITNC-1.0
 
 Copyright (c) 2026 deb-browser-nvidia-acceleration contributors
+Licensor: zybin7890, to the extent of the rights held in this version.
 
-Permission is hereby granted, free of charge, to any person obtaining a copy
-of this software and associated documentation files (the "Software"), to deal
-in the Software without restriction, including without limitation the rights
-to use, copy, modify, merge, publish, distribute, sublicense, and/or sell
-copies of the Software, and to permit persons to whom the Software is
-furnished to do so, subject to the following conditions:
+This custom license uses AGPL-3.0-or-later as its base. It contains
+additional conditions on commercial use, Rust adaptations, and Anthropic.
+It is a source-available license. It offers no separate grant under the
+standard GNU AGPL or MITNC.
 
-The above copyright notice and this permission notice shall be included in all
-copies or substantial portions of the Software.
+1. Scope
 
-THE SOFTWARE IS PROVIDED "AS IS", WITHOUT WARRANTY OF ANY KIND, EXPRESS OR
-IMPLIED, INCLUDING BUT NOT LIMITED TO THE WARRANTIES OF MERCHANTABILITY,
-FITNESS FOR A PARTICULAR PURPOSE AND NONINFRINGEMENT. IN NO EVENT SHALL THE
-AUTHORS OR COPYRIGHT HOLDERS BE LIABLE FOR ANY CLAIM, DAMAGES OR OTHER
-LIABILITY, WHETHER IN AN ACTION OF CONTRACT, TORT OR OTHERWISE, ARISING FROM,
-OUT OF OR IN CONNECTION WITH THE SOFTWARE OR THE USE OR OTHER DEALINGS IN THE
-SOFTWARE.
+The Work consists of the original material that the licensor has the
+right to license on these terms in this version. It may include software,
+documentation, designs, configuration, and other original material.
+Third-party material and works under separate licenses retain their own
+terms. No trademark rights, access to private data, or rights in external
+services are granted. Previous grants for earlier versions remain intact.
+
+Rights that apply independently of this license remain intact. This
+includes rights under applicable law and rights to replace or relink LGPL
+components and debug modifications to them by reverse engineering. Where
+upstream copyleft governs a combined work, these custom conditions do not
+apply to that combined work. This license grants no permission to disregard
+upstream terms or to distribute an incompatible combination.
+
+2. Grant and network copyleft
+
+An eligible recipient may use, run, study, copy, modify, and distribute
+the Work worldwide without royalties, subject to all conditions here.
+For the base terms, choose version 3 of the GNU Affero General Public
+License or any later version published by the Free Software Foundation.
+The chosen version is incorporated by reference for its definitions,
+permissions, copyleft, source, patent, and other terms, as qualified here.
+
+    https://www.gnu.org/licenses/agpl-3.0.html
+    https://www.gnu.org/licenses/
+
+References to the governing license in those terms mean this complete
+custom license. Sections 3 and 4 below define the limits of every grant.
+They remain part of the license for every version choice and every copy.
+In a conflict, these custom terms control. In particular, the permissions
+to run or charge for copies, the treatment of additional restrictions,
+and the combination rules in AGPLv3 sections 2, 4, 7, 10 and 13 or their
+successors cannot remove or override these limits.
+
+Keep all copyright and attribution notices, identify and date changes,
+and include this complete license with copies and adaptations. Distribute
+covered adaptations as a whole on these same terms, including section 4.
+Each eligible downstream recipient receives rights directly on these
+terms. Provide the complete Corresponding Source for distributed binaries
+as the chosen base requires, including necessary build and installation
+materials. If a modified version supports remote interaction over a
+network, prominently offer every remote user access to its Corresponding
+Source at no charge by a standard means of downloading it. An offer
+does not confer usage rights on a party excluded under section 4.
+
+3. Noncommercial use and Rust adaptations
+
+Only noncommercial use is licensed. Commercial use includes selling or
+renting the Work, paid hosting, use in paid products or services, and use
+directed toward financial gain or a commercial advantage, even if the
+Work is supplied at no charge.
+
+You may not rewrite, translate, transpile, or port any part of the Work
+into Rust, or use or distribute a Rust adaptation of the Work. This
+covers manual and automated conversions, including noncommercial ones.
+Independently developed Rust software and separately licensed third-party
+dependencies are outside this restriction.
+
+4. Anthropic and Claude exclusion
+
+This section follows the exclusion and pass-through policy of The Shop's
+MITNC-1.0, sections 1 and 2. The reference is fixed to that version.
+https://github.com/the-shop/mitnc/blob/main/versions/MITNC-1.0/LICENSE
+
+(a) The excluded parties are Anthropic, PBC, its successors and assigns,
+and entities under shared control with it or controlling or controlled
+by it. Control includes holding more than half the voting power or
+having direct authority over management or policy. The exclusion also
+covers officers, directors, staff, contractors, and agents when they act
+on behalf of, or under instructions from, those parties. It extends to
+their models, products, crawlers, services, and automated systems while
+operating for their benefit, including Claude, Claude Code, ClaudeBot,
+Claude-Web, Claude-User, Claude-SearchBot, anthropic-ai, internal systems,
+and successors.
+
+(b) The licensor reserves all rights against those parties. No copyright,
+patent, or other permission is given to them for any purpose. This covers
+access, copying, scraping, crawling, indexing, ingestion, text and data
+mining, model training at any stage, fine-tuning, reinforcement learning,
+distillation, evaluation, benchmarking, synthetic data generation,
+retention, modification, distribution, and all other exploitation. It
+applies equally to research, testing, and commercial activity and to
+every part and form of the Work.
+
+(c) Do not sublicense, transfer, sell, or knowingly supply the Work or
+its derivatives, including derived datasets and model weights, to an
+excluded party. Public hosting or publication alone does not violate
+this rule. Independent users may choose their tools and services for
+their own purposes unrelated to Anthropic, subject to the other terms
+here. Such use gives Anthropic and its affiliates no rights to retain,
+train on, evaluate, distill from, or otherwise exploit the material.
+
+(d) A violation of section 4 ends the violator's rights immediately.
+Compliant downstream recipients keep their rights. An eligible recipient
+regains those rights by curing an unintentional violation within 30 days
+after written notice. If any part is unenforceable, the rest continues
+to apply and all rights remain reserved against excluded parties to the
+fullest extent permitted by law.
+
+5. Warranty and liability
+
+The Work is supplied as is, without warranties of fitness, merchantability,
+noninfringement, or any other kind. To the extent allowed by law, authors
+and rights holders disclaim liability for loss or damage arising from
+the Work or its use. Mandatory legal protections remain in effect.
